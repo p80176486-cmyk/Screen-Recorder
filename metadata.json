@@ -1,0 +1,6 @@
+{
+  "name": "Screen Recorder",
+  "description": "High-definition mobile screen recorder with clean light-mode studio controls, audio capture, and local MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

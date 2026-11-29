@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Screen Recorder</string>
+    <string name="notification_channel_name">Screen Recording</string>
+    <string name="notification_channel_desc">Controls and status for active screen recording</string>
+    <string name="notification_title_recording">Recording screen</string>
+    <string name="notification_title_paused">Recording paused</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_stop">Stop</string>
+    <string name="admob_banner_unit_id">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="admob_interstitial_unit_id">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="admob_rewarded_unit_id">ca-app-pub-3940256099942544/5224354917</string>
+</resources>
